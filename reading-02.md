@@ -13,7 +13,7 @@ It is better to have more cores when running multiple programs.
 
 4. What are the tradeoffs you’d evaluate while selecting a storage device?
 
-## Think about others with a background similar to yours. How would you explain to them the key parts of a computer, in a way they’d best connect with?
+#### Think about others with a background similar to yours. How would you explain to them the key parts of a computer, in a way they’d best connect with?
 
 ## Things I want to know more about
 
