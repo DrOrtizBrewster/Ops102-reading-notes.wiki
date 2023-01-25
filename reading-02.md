@@ -17,7 +17,7 @@ It is better to have more cores when running multiple programs at the same time.
 
 3. What details are you looking for when finding a motherboard which fits your processor?
 
- <space><space>*<space> When pairing a CPU with a Motherboard, there are three things you have to check to ensure compatibility:
+ <space><space><space><space>*<space> When pairing a CPU with a Motherboard, there are three things you have to check to ensure compatibility:
 
 ** The CPU’s socket
 ** The motherboard’s chipset
