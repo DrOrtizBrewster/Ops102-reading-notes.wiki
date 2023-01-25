@@ -5,8 +5,9 @@
 ## Overview
 
 1. Which is better in a CPU, more cores or higher speed? Under which circumstances is that true? 
+It is better to have more cores when running multiple programs.
 
-2. How many CPU cores does a computer need?
+2. How many CPU cores does a computer need?  For the average user 2-4 will suffice.
 
 3. What details are you looking for when finding a motherboard which fits your processor?
 
