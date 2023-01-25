@@ -1,14 +1,12 @@
 # Reading Notes Day 2
 
-#### Why does this topic matter as it relates to what you are studying in this module?
-###### It is essential to understand the hardware of a computer because that is where security begins.
+## Why does this topic matter as it relates to what you are studying in this module?
+#### It is essential to understand the hardware of a computer because that is where security begins.
 
-## Overview
+## Which is better in a CPU, more cores or higher speed? Under which circumstances is that true? 
+####It is better to have more cores when running multiple programs at the same time. Multiple cores allow PCs to run multiple processes at the same time with greater ease, increasing your performance when multitasking or under the demands of powerful apps and programs.
 
-1. Which is better in a CPU, more cores or higher speed? Under which circumstances is that true? 
-It is better to have more cores when running multiple programs at the same time. Multiple cores allow PCs to run multiple processes at the same time with greater ease, increasing your performance when multitasking or under the demands of powerful apps and programs.
-
-<i> * In a single-core processor, the performance of the CPU is limited by the time taken to communicate with cache and RAM. Approximately 75% of CPU time is used waiting for memory access results.  To improve the performance of their processors, manufacturers have been releasing more multi-core machines.  A CPU that offers multiple cores may perform significantly better than a single-core CPU of the same speed.</i>.   
+####<i>In a single-core processor, the performance of the CPU is limited by the time taken to communicate with cache and RAM. Approximately 75% of CPU time is used waiting for memory access results.  To improve the performance of their processors, manufacturers have been releasing more multi-core machines.  A CPU that offers multiple cores may perform significantly better than a single-core CPU of the same speed.</i>.   
 [Source 1](https://www.newcmi.com/blog/how-many-cores#:~:text=A%20CPU%20that%20offers%20multiple,of%20powerful%20apps%20and%20programs)
 
 2. How many CPU cores does a computer need?  For the average user, 2-4 will suffice.
