@@ -1,6 +1,6 @@
 # Reading Notes Day 2
 
-## Assembling the Parts - [How to Build a Computer](https://link-url-here.org)
+## Assembling the Parts - [How to Build a Computer](https://www.wikihow.com/Build-a-Computer)
 
 1. Antistatic wrist-strap cable to prevent electrostatic charge.
 2. Open case
