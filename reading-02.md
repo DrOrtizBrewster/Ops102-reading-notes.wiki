@@ -14,5 +14,3 @@
 10. Install storage drives
 11. Connect the power supply to any necessary components.
 12. Complete assembly.
-
-https://www.wikihow.com/Build-a-Computer
