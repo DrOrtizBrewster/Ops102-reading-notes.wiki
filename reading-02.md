@@ -1,16 +1,19 @@
 # Reading Notes Day 2
 
-## Assembling the Parts - [How to Build a Computer](https://www.wikihow.com/Build-a-Computer)
+## Begin with a statement addressing why this topic matters as it relates to what you are studying in this module.
 
-1. Antistatic wrist-strap cable to prevent electrostatic charge.
-2. Open case
-3. Install power supply
-4. Add components to the motherboard: processor, RAM, power supply to power connectors
-5. Attach RAM to the motherboard
-6. CPU cooler
-7. Prepare case
-8. Secure motherboard
-9. Plug in connectors
-10. Install storage drives
-11. Connect the power supply to any necessary components.
-12. Complete assembly.
+## Overview
+
+1. Which is better in a CPU, more cores or higher speed? Under which circumstances is that true? 
+
+2. How many CPU cores does a computer need?
+
+3. What details are you looking for when finding a motherboard which fits your processor?
+
+4. What are the tradeoffs you’d evaluate while selecting a storage device?
+
+## Think about others with a background similar to yours. How would you explain to them the key parts of a computer, in a way they’d best connect with?
+
+## Things I want to know more about
+
+
