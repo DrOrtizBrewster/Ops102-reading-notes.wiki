@@ -1,4 +1,4 @@
-# My Reading Notes
+# My Reading Notes for Day 1
 
 ## The Big Hack Article
 
