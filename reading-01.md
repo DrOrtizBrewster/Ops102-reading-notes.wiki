@@ -1,6 +1,8 @@
 # My Reading Notes
 
-## 
+## The Big Hack Article
+
+* Thirty U.S. companies were impacted by this hack via hardware. 
 
 * Processor (CPU) - Brain
 * Motherboard - Interface between all components and the processor
