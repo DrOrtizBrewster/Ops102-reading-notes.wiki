@@ -1,4 +1,4 @@
-# Reading Notes Day 2
+# My Reading Notes for Day 2
 
 ## Why does this topic matter as it relates to what you are studying in this module?
 
