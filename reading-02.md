@@ -16,6 +16,7 @@ It is better to have more cores when running multiple programs at the same time.
 For the average user, 2-4 will suffice.
 
 <i>As of 2019, most consumer CPUs feature between two and twelve cores. Workstation and server CPUs may feature as many as 48 cores.</i>. 
+
 [Source 2](https://www.computerhope.com/jargon/c/core.htm#:~:text=A%20CPU%20can%20have%20multiple,as%20many%20as%2048%20cores)
 
 ## What details are you looking for when finding a motherboard which fits your processor?
@@ -25,17 +26,25 @@ When pairing a CPU with a Motherboard, there are three things you have to check 
 * The CPU’s socket
 * The motherboard’s chipset
 * BIOS compatibility.
+
 [Source 3](https://www.cgdirector.com/cpu-motherboard-compatibility)
 
 ## What are the tradeoffs you’d evaluate while selecting a storage device?
 
-* speed (how quickly data can be accessed)
-* cost per storage unit (i.e. price per gigabyte or megabyte)durability (toughness)
-* portability (how easy it is to move it from one computer to another)
+* Speed (how quickly data can be accessed)
+* Cost per storage unit (i.e. price per gigabyte or megabyte, durability (toughness)
+* Portability (how easy it is to move it from one computer to another)
+
 [Source 4](https://www.bbc.co.uk/bitesize/guides/ztyd3k7/revision/4)
 
 ## Think about others with a background similar to yours. How would you explain to them the key parts of a computer, in a way they’d best connect with?
 
+For educators, I would describe the campus layout of the building as the case that holds all of the necessary components, like a campus map. All of the buildings on the campus work together to make a campus function. The CPU is similar to the central office building with several offices. This is where the primary information is processed and disseminated throughout the other buildings. Information can come in and out of the main office building, be processed, and shared throughout the campus. Similarly, the other buildings like the graphics card, fan, optical drive, and hard drive work together to make a whole school organization.
+
 ## Things I want to know more about
+
+I want to learn more about the different types of hard drives and graphics cards.
+
+
 
 
