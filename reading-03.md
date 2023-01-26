@@ -19,7 +19,7 @@ The teacher begins their day by looking at school system messages, some from the
 * BIOS starts boot sequence - looks for the operating system
 * BIOS fetches OS from the hard drive and loads it into the RAM
 * BIOS transfers control to the OS
-[Source] (https://www.futurelearn.com/info/courses/computer-systems/0/steps/53497)
+[Source](https://www.futurelearn.com/info/courses/computer-systems/0/steps/53497)
 
 ### What is the “Power On Self Test”?
 * Short for power on self-test, the POST is a test the computer must complete to verify all hardware is working properly before starting the remainder of the boot process. 
@@ -43,7 +43,7 @@ CMOS - Complementary metal-oxide-semiconductor
 * A battery-powered semiconductor chip (memory).
 * CMOS battery failure could result in the wrong date and time each time the system is powered off.
 * It will show a Checksum Error if the battery is replaced or BIOS reset.
-[Source] (https://www.learncomputerscienceonline.com/bios/)
+[Source](https://www.learncomputerscienceonline.com/bios/)
 
 ## Things I want to know more about
 * The CPU's first job is to locate and initiate the process of loading the operating system every time the computer system is switched on. This is done with the help of a system utility program called BIOS. The BIOS also performs some initial diagnostic tests (POST) and initilizes the hardware during the booting process.
