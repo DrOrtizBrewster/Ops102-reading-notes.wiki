@@ -55,8 +55,7 @@ CMOS - Complementary metal-oxide-semiconductor
 * Both BIOS and CMOS work together to load the operating system. The CMOS is a small battery-powered RAM that retains the user settings and other data required during the booting process.
 * During the booting process, BIOS needs information such as date, time and other information about user system settings preferences. This information is provided by CMOS.
 
-## Functions of ROMBIOS - BIOS is embedded on a ROM Chip, so commonly referred to as ROMBIOS.
-
+Functions of ROMBIOS - BIOS is embedded on a ROM Chip, so commonly referred to as ROMBIOS.
 * Starts when the user switches on the computer system.
 * Check the power supply 
 * Check essential internal components such as RAM and external peripheral devices are connected and working.
@@ -66,33 +65,29 @@ CMOS - Complementary metal-oxide-semiconductor
 * Hand over the system control to the operating system once the OS is fully loaded and operational.
 [Source](https://www.learncomputerscienceonline.com/bios/)
 
-## BIOS and CMOS Setup Configuration
+BIOS and CMOS Setup Configuration
 * Switch on the computer, and a message is displayed on your monitor to press a specified key to enter the BIOS menu.
 * Example, <i> Press F1 to enter CMOS setup.</i>
 * By accessing this CMOS utility program, the user can edit and modify the BIOS configuration settings.
 * Things you can do here: configure hardware components, adjust CPU clocking speed, settings for system clock, and enabling or disabling the system components.
 
-## CMOS Setup
+CMOS Setup
 * Gives options for selecting which devices are potential boot devices and in which order booting from them will be attempted.
 
-## The Startup Sequence Components
+The Startup Sequence Components
 * CPU - large chip
 * RAM - Temporarily stores data while the computer is running - Volatile - Fast
 * ROM - Read-only memory - Only contains data installed by the manufacturer. Stores BIOS - non-volatile - fast
 * Hard drive/disk - primary storage device - non-volatile - slow - stores operating system
 * BIOS - stored in the ROM - contains all basic code to control computer hardware like keyboard, mouse, and monitor.
 
-## ROM - Read-only memory
-
+ROM - Read-only memory
 Non-volatile memory - hard-coded into the motherboard and cannot be altered or deleted - doesn't need power to run unlike RAM
 Newer devices use flash memory instead.
 
 HDD is like RAM but slower
-
 SST better than HDD less likely to break
 
-## CPU initiales - 
-
-Malware - software that is specifically designed to disrupt, damage, or gain unauthorized access to a computer system.
+Malware - software specifically designed to disrupt, damage, or gain unauthorized access to a computer system.
 
 
