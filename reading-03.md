@@ -90,4 +90,4 @@ SST better than HDD less likely to break
 
 Malware - software specifically designed to disrupt, damage, or gain unauthorized access to a computer system.
 
-
+What is a boot sector? A boot sector exists on an internal hard drive where an operating system like Windows is installed, as well as storage devices
