@@ -24,6 +24,9 @@ Each of these tasks required its own program or command: one to change directori
 
 ##Explain what Linux is, using anything except English.
 
+<img src="image url" alt="alt text" title="image Title" width="150"/>
+
+![Image](https://commons.wikimedia.org/wiki/File:Linux_logo.jpg)
 [Penguin](https://commons.wikimedia.org/wiki/File:Linux_logo.jpg)
 
 ## My Notes
