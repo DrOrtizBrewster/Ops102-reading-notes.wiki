@@ -21,6 +21,17 @@ Command Prompt - It is the path displayed to prompt user to enter a command. Lik
 Each of these tasks required its own program or command: one to change directories (cd), another to list their contents (ls), a third to rename or move files (mv), and so on.
 
 ##What are relative and absolute paths? What is special about starting with a ~ (tilde) or a ‘/’ character in the path?
+cd ../ ../etc
+pwd
+To go straight from our home directory to the etc directory
+
+Those above are called relative paths because the .. will send you back or forth is relative to where you begin.
+
+Absolute paths - No matter what your current working directory, it will have the same effect. Like,
+cd - always takes you to home directory.
+cd/ to switch to the root directory
+Any path that starts with a forward slash / is an absolute path
+whoami command will remind you of the username
 
 ##Explain what Linux is, using anything except English.
 
@@ -55,17 +66,7 @@ Cd ../..
 If you need to move up through multiple levels of parent directories
 These are moving a folder back each time.
 
-cd ../ ../etc
-pwd
-To go straight from our home directory to the etc directory
 
-Those above are called relative paths because the .. will send you back or forth is relative to where you begin.
-
-Absolute paths - No matter what your current working directory, it will have the same effect. Like,
-cd - always takes you to home directory.
-cd/ to switch to the root directory
-Any path that starts with a forward slash / is an absolute path
-whoami command will remind you of the username
 
 There’s one other handy shortcut which works as an absolute path. As you’ve seen, using “/” at the start of your path means “starting from the root directory”. Using the tilde character (”~”) at the start of your path similarly means “starting from my home directory”.
 cd ~
