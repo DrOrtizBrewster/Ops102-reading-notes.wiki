@@ -24,7 +24,7 @@ Each of these tasks required its own program or command: one to change directori
 
 ##Explain what Linux is, using anything except English.
 
-<center><src="https://commons.wikimedia.org/wiki/File:Linux_logo.jpg"></center>
+[Penguin](https://commons.wikimedia.org/wiki/File:Linux_logo.jpg)
 
 ## My Notes
 One of the early operating systems was called Unix. Users could connect to it remotely via individual terminals. They would send keystrokes to the server. By using only short text, it was efficient.
