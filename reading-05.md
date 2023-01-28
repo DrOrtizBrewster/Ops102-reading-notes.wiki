@@ -27,9 +27,11 @@ Each of these tasks required its own program or command: one to change directori
 <img src="image url" alt="alt text" title="image Title" width="150"/>
 
 ![Image](https://commons.wikimedia.org/wiki/File:Linux_logo.jpg)
+
 [Penguin](https://commons.wikimedia.org/wiki/File:Linux_logo.jpg)
 
-## My Notes
+## My Notes and Things I want to learn more about.
+
 One of the early operating systems was called Unix. Users could connect to it remotely via individual terminals. They would send keystrokes to the server. By using only short text, it was efficient.
 
 Linux is a sort-of-descendent of Unix. The core part of Linux is designed to behave similarly to a Unix system, such that most of the old shells and other text-based programs run on it quite happily.
