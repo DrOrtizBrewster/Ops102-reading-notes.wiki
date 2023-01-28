@@ -23,7 +23,7 @@ Each of these tasks required its own program or command: one to change directori
 ##What are relative and absolute paths? What is special about starting with a ~ (tilde) or a ‘/’ character in the path?
 
 ##Explain what Linux is, using anything except English.
-![Penguine](https://pixabay.com/vectors/tux-penguin-animal-cute-linux-158547)
+[![Penguine](https://pixabay.com/vectors/tux-penguin-animal-cute-linux-158547/)
 
 ## My Notes
 One of the early operating systems was called Unix. Users could connect to it remotely via individual terminals. They would send keystrokes to the server. By using only short text, it was efficient.
