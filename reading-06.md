@@ -1,6 +1,6 @@
 ##Readings: SOHO Networking
 
-## Why does this topi matter?
+## Why does this topic matter?
 This topic matter because it is important to understand why the Linxus router still exists and that it is updated. Routers are an important part of security.
 
 1. What makes the Linksys WRT54GL famous?
