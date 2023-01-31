@@ -38,3 +38,26 @@ You can only establish a single connection to Windows PCs that have remote deskt
 If you want to establish RDP connections to a secure enterprise network from a remote location, you’ll also need the Remote Desktop Gateway service installed and configured on a suitable Windows Server installation. This also offers increased security, replacing the need for an internal virtual private network (VPN).
 All Windows PCs and servers can use RDP to connect to another Windows device, but only certain versions of Windows allow RDP connections. This proprietary protocol rivals the open-source Virtual Network Computing (VNC) protocol commonly used on Linux and other platforms.
 
+GUI - Graphical User Interface
+SCP - Secure C Protocol
+8 Bits to a Byte
+IPv4 - 172.16.254.1 = First three groups need to match when connecting two machines for our purposes.
+IPv4 - Older protocol
+IPv6 - cause we will run out of IPv4
+NAT - Network address translation - Reassigns public addresses - Takes all of our home devices into a single public address.
+Above the IPv4 and IPv6, there is TCP UDP Layer
+
+First Layer:
+Application Layer: FTP (File Transfer Protocol) --  HTTP (Hypertext Transfer Protocol) --- Telnet. -- DNS (Domain Name Protocol) --- RIP (Routing Info Protocol)
+
+Second Layer: Transport Layer
+TCP -- UDP - Connection Protocols - Transport layers
+
+Third Layer:
+Internet Layer - IPv6 -- IPv6 -- OSPF --- EIGRP
+
+Fourth Layer: Link Layer
+Ethernet -- Frame Relay -- IS IS
+
+
+DHCP - Dynamic Host C Protocol
